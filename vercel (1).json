@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "functions": {
+    "api/index.js": {
+      "runtime": "nodejs20.x"
+    }
+  },
+  "routes": [
+    { "src": "/healthz", "dest": "/api/index.js" },
+    { "src": "/preflight/validate", "dest": "/api/index.js" },
+    { "src": "/errors/advise", "dest": "/api/index.js" }
+  ]
+}
